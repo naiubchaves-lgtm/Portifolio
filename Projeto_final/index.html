@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anne Naiub · Front-End & Zdoub</title>
+  <meta name="description" content="Portfólio de Anne Naiub: estudante de Ciência da Computação, aprendiz de Front-End e fundadora da Zdoub.">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <div class="degrade"></div>
+
+  <header class="topo">
+    <nav class="menu">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre Mim</a></li>
+        <li><a href="#zdoub">Minha criação</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    
+    <section id="inicio" class="apresentacao">
+      <canvas class="chuva"></canvas>
+
+      <div class="apresentacao-texto">
+        <p class="saudacao"><span class="prompt">&gt;</span> <span class="digitando"></span><span class="cursor">_</span></p>
+        <h1 class="nome">Anne Naiub</h1>
+        <p>O que uma contadora faz programando Arduino? Role para baixo e descubra.</p>
+      </div>
+
+      <button class="cracha" type="button" title="Clique em mim!" aria-label="Crachá de Anne Naiub, Fundadora da Zdoub. Clique para balançar.">
+        <span class="presilha"></span>
+        <span class="cordao"></span>
+        <span class="cracha-cartao">
+          <span class="cracha-furo"></span>
+          <img src="img/foto.jpeg" alt="Anne sorrindo, de óculos e cabelo longo" class="cracha-foto" width="450" height="600">
+          <span class="cracha-nome">Anne Naiub</span>
+          <span class="cracha-cargo">Analista de operações & estudante de Ciência da computação</span>
+        
+        </span>
+      </button>
+    </section>
+
+    
+    <section id="sobre" class="sobre">
+      <h2>Sobre mim</h2>
+
+      <div class="sobre-conteudo">
+        <div class="sobre-fotos">
+          <img src="img/trabalho.jpeg" alt="Anne no escritório, sorrindo, de óculos e crachá, apoiada em uma cadeira azul" class="foto-tras" width="1202" height="1600" loading="lazy">
+          <img src="img/sobre.jpeg" alt="Projeto com Arduino: tela OLED mostrando a frase 'Só aceito Pix agora', ao lado de um sensor ultrassônico e fios coloridos" class="foto-frente" width="737" height="1600" loading="lazy">
+        </div>
+
+        <div class="sobre-texto">
+          <p>Me chamo Anne Naiub e atuo como <strong>Analista de Operações</strong>. Sou formada em Ciências Contábeis e pós-graduada em Auditoria, Compliance e Gestão de Risco, uma bagagem analítica que hoje levo para a graduação em Ciência da Computação.</p>
+          <p>Movida pela curiosidade e pela vontade de criar, gosto de explorar diferentes frentes da tecnologia: me divirto montando projetos de eletrônica com Arduino e, ao mesmo tempo, descubro o universo do front-end com HTML, CSS e JavaScript.</p>
+          <p>Encaro cada projeto como um laboratório: um espaço para experimentar, errar, evoluir e construir soluções minimalistas que façam sentido na prática.</p>
+
+          <ul class="tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Git</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="zdoub" class="zdoub">
+      <h2 class="sr-only">Zdoub</h2>
+      <img src="img/zdoub-negativo.svg" alt="Logo Zdoub" class="logo">
+
+      <p class="anatomia">
+        <span class="cor-signal">do</span> + <span class="cor-pulse">ub</span> = doub
+      </p>
+      <p>O Z veio depois: ele abre o nome e junta as duas partes em um só desenho.</p>
+
+        <div class="historia-texto">
+          <p>A Zdoub nasceu de um olhar. Inicialmente criada como DOUB Photos — um projeto de fotografia que registrava momentos e detalhes do cotidiano —, a marca carregava no próprio nome a união do casal: o encontro das últimas sílabas de duas histórias que compartilham o mesmo entusiasmo por tecnologia.</p>
+
+          <div class="mais">
+            <p>Embora o projeto de fotografia tenha cumprido seu ciclo, o propósito da DOUB continuou vivo e evoluiu. Dessa paixão combinada por tecnologia e eficiência, nasceu a Zdoub: um conjunto de aplicações de rotina diária, desenvolvido para simplificar e organizar a vida de um jovem casal.</p>
+            <p>Hoje, a Zdoub está na fronteira entre a gestão de rotinas (cardápios, finanças, mídias e tarefas) e a automação residencial física, preparando o terreno para a integração completa com o hardware da casa.</p>
+            <p>A Zdoub é movida pela curiosidade e pelo desejo constante de criar algo maior. Seja o embrião de uma futura startup de automação, a criação de novos aplicativos de utilidade diária ou até a exploração do universo de desenvolvimento de games — uma paixão geek que mantemos viva —, a marca carrega um futuro totalmente aberto e cheio de possibilidades.</p>
+          </div>
+
+          <button class="botao-mais" type="button" aria-expanded="false">Saiba mais</button>
+        </div>
+
+
+      <ul class="tags">
+        <li>Curiosidade</li>
+        <li>Eficiência</li>
+        <li>Vontade de criar algo maior</li>
+      </ul>
+
+      <p>Cada aplicação resolve uma parte da rotina. Juntas, formam um sistema só.</p>
+
+      <div class="galeria">
+        <article class="card">
+          <span class="card-status">em construção</span>
+          <h3>Finanças</h3>
+          <p>Gastos, metas e contas da casa organizados em um só painel.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-status">em construção</span>
+          <h3>House</h3>
+          <p>Automação residencial: luzes, sensores e rotinas controlados pelo celular.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-status">em construção</span>
+          <h3>Cozinha</h3>
+          <p>Despensa e inventário automáticos, com uma galeria de receitas.</p>
+        </article>
+      </div>
+
+      <figure class="conceito">
+        <span class="card-status">conceito inicial</span>
+        <img src="img/doub-house-conceito.jpeg" alt="Painel do DOUB house: relógio com a previsão do tempo, cardápio do dia do casal e uma planta 3D da casa com cenas de iluminação" width="1240" height="580" loading="lazy">
+        <figcaption>Primeira versão do DOUB house: relógio, cardápio do dia e a planta 3D da casa com cenas de luz. É a base do que a Zdoub quer construir.</figcaption>
+      </figure>
+
+      <p class="em-breve">
+        <span class="prompt">&gt;</span> EM BREVE<span class="cursor">_</span>
+      </p>
+      <p class="em-breve-texto">O DOUB house está sendo reconstruído como parte da Zdoub.</p>
+    </section>
+
+    
+    <section id="contato" class="contato">
+      <div class="contato-topo">
+        <h2>Contato</h2>
+        <p>Quer conversar sobre tecnologia, projetos ou a Zdoub? Me chama!</p>
+      </div>
+
+      <div class="contato-conteudo">
+        <div class="contato-info">
+          <ul class="contato-links">
+            <li>
+              <a href="https://github.com/naiubchaves-lgtm" target="_blank" rel="noopener">
+                <svg class="icone" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/anne-naiub" target="_blank" rel="noopener">
+                <svg class="icone" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg>
+                LinkedIn
+              </a>
+            </li>
+            <li>
+              <a href="mailto:naiubtech@gmail.com">
+                <svg class="icone" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/></svg>
+                E-mail
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="formulario" action="https://formsubmit.co/naiubtech@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nova mensagem do portfólio!">
+
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" autocomplete="name" required>
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+          <button type="submit">Enviar mensagem</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>© 2026 Anne Naiub</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
